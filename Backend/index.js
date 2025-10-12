@@ -14,7 +14,7 @@ const app=express();
 // CORS
 const allowedOrigins = [
   'http://localhost:5173',
-  'https://schoolpaymentsystem.netlify.app'
+  'https://verdant-madeleine-2c77bd.netlify.app'
 ];
 
 app.use(cors({
