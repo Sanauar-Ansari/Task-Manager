@@ -1,8 +1,4 @@
 import Task from "../models/Task.js"
-
-// @desc Get all tasks for logged-in user
-// @route GET /api/tasks
-// @access Private
 export const getTasks = async (req, res) => {
   try {
     // Find tasks belonging to the logged-in user
@@ -11,6 +7,11 @@ export const getTasks = async (req, res) => {
     res.status(200).json({
       success: true,
       count: tasks.length,
+       user: {
+        id: req.user._id,
+        name: req.user.name,
+        email: req.user.email,
+      },
       tasks,
     });
   } catch (error) {

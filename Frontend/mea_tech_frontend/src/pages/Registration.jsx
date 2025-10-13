@@ -29,7 +29,6 @@ const Registration = () => {
         alert(res?.data?.message);
         // window.location.reload();
         setFormData({ name: "", email: "", password: "" })
-        navigate("/");
       } else {
         alert(res?.data?.message || "Signup failed");
       }

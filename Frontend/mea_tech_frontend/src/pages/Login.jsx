@@ -43,7 +43,7 @@ const Login = () => {
   
   };
   return (
-     <div className="flex items-center justify-center min-h-screen bg-gray-100">
+     <div className="flex flex-col items-center justify-center min-h-screen bg-gray-100 ">
       <form
         onSubmit={handleSubmit}
         className="bg-white p-8 rounded-2xl shadow-lg w-full max-w-sm"
@@ -94,6 +94,12 @@ const Login = () => {
           <Link to="/signup" >Don't have account? <span className="text-blue-600">Register</span> </Link>  
         </div>
         </form>
+
+        <div className="pt-5">
+          <p>For Login Use Following Creadentials.</p>
+          <p>Email: meatech@gmail.com</p>
+          <p>Password: meatech123</p>
+        </div>
     </div>
   )
 }
