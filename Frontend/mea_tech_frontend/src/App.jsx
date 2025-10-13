@@ -6,7 +6,7 @@ import Registration from './pages/Registration'
 import { BrowserRouter,Routes,Route ,Navigate} from 'react-router-dom'
 
 
-
+//test
 function App() {
   const token = localStorage.getItem("token");
 
