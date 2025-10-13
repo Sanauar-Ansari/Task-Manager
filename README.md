@@ -80,6 +80,8 @@ DELETE  /api/delete-task/:id  To delete task
 
  ## Screenshots
 
+![image alt](https://github.com/Sanauar-Ansari/Task-Manager/blob/32e946ea0d3bbdb3a51045cb13575076a56ed473/Screenshot%202025-10-13%20130437.png)
+![image alt](https://github.com/Sanauar-Ansari/Task-Manager/blob/32e946ea0d3bbdb3a51045cb13575076a56ed473/Screenshot%202025-10-13%20130513.png)
 
 
  
