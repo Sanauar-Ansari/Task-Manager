@@ -14,7 +14,7 @@ const app=express();
 // CORS
 const allowedOrigins = [
   'http://localhost:5173',
-  'https://verdant-madeleine-2c77bd.netlify.app'
+  'https://fanciful-shortbread-f029ce.netlify.app'
 ];
 
 app.use(cors({
